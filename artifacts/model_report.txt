@@ -1,0 +1,88 @@
+================================================================================
+MODEL TRAINING AND EVALUATION REPORT
+================================================================================
+
+
+LogisticRegression
+----------------------------------------
+Train Accuracy:  0.7866
+Test Accuracy:   0.7449
+Precision:       0.4175
+Recall:          0.7414
+F1-Score:        0.5342
+ROC-AUC:         0.8137
+Confusion Matrix:
+[[176  60]
+ [ 15  43]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         0.0       0.92      0.75      0.82       236
+         1.0       0.42      0.74      0.53        58
+
+    accuracy                           0.74       294
+   macro avg       0.67      0.74      0.68       294
+weighted avg       0.82      0.74      0.77       294
+
+
+RandomForest
+----------------------------------------
+Train Accuracy:  1.0000
+Test Accuracy:   0.8367
+Precision:       0.6667
+Recall:          0.3448
+F1-Score:        0.4545
+ROC-AUC:         0.8158
+Confusion Matrix:
+[[226  10]
+ [ 38  20]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         0.0       0.86      0.96      0.90       236
+         1.0       0.67      0.34      0.45        58
+
+    accuracy                           0.84       294
+   macro avg       0.76      0.65      0.68       294
+weighted avg       0.82      0.84      0.82       294
+
+
+XGBoost
+----------------------------------------
+Train Accuracy:  1.0000
+Test Accuracy:   0.8299
+Precision:       0.6250
+Recall:          0.3448
+F1-Score:        0.4444
+ROC-AUC:         0.7896
+Confusion Matrix:
+[[224  12]
+ [ 38  20]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         0.0       0.85      0.95      0.90       236
+         1.0       0.62      0.34      0.44        58
+
+    accuracy                           0.83       294
+   macro avg       0.74      0.65      0.67       294
+weighted avg       0.81      0.83      0.81       294
+
+
+================================================================================
+SUMMARY
+================================================================================
+
+Best Model: RandomForest
+Best ROC-AUC Score: 0.8158
+
+Model Comparison (sorted by ROC-AUC):
+--------------------------------------------------------------------------------
+Model                     Train Acc    Test Acc     Precision    Recall       F1           ROC-AUC     
+--------------------------------------------------------------------------------
+RandomForest              1.0000       0.8367       0.6667       0.3448       0.4545       0.8158      
+LogisticRegression        0.7866       0.7449       0.4175       0.7414       0.5342       0.8137      
+XGBoost                   1.0000       0.8299       0.6250       0.3448       0.4444       0.7896      
